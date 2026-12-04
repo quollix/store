@@ -92,7 +92,7 @@ func (f *FileSystemOperatorImpl) validateUpdateConfig(updateConfigPath string, c
 		if strings.TrimSpace(tag) == "" {
 			return u.Logger.NewError(invalidUpdateConfigEmptyForcedTag, "path", updateConfigPath, tools.ImageField, image)
 		}
-		_, core, _ := tools.SplitTag(strings.TrimSpace(tag))
+		_, core, _ := u.SplitTag(strings.TrimSpace(tag))
 		if _, err := f.TagSelector.Parse(core); err != nil {
 			return u.Logger.NewError(invalidUpdateConfigInvalidTag, "path", updateConfigPath, tools.ImageField, image, tools.TagField, tag)
 		}

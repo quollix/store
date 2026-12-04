@@ -112,6 +112,8 @@ github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 h1:Jamvg5psRI
 github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/quollix/common v1.4.1 h1:OILkB3vNHVvCHDn7Ojk0KWeISjMMTSHw6URha7etZSU=
 github.com/quollix/common v1.4.1/go.mod h1:TlsfycFoQZnlnMUoz17dmWuVJnWUSV0lodUbu8Otsyg=
+github.com/quollix/common v1.4.4 h1:IIly1VnW4TF5yrWdYed+9IPiQFkPqqnE4d61PpQBu2U=
+github.com/quollix/common v1.4.4/go.mod h1:dahHn+htCPnDxyIqy7pq6ZY7ARVZNUBBmIAGXh/x57c=
 github.com/quollix/deepstack v1.2.5 h1:R9H1sa/yMkCRRAG7KpkAJ9ZW8yAWVF7QgXqpfvGUmds=
 github.com/quollix/deepstack v1.2.5/go.mod h1:rrq8zVQXchir4EnlloUQlbe8rE5QrtiJjmlvztZVKu8=
 github.com/quollix/taskrunner v1.2.9 h1:Yd4fFkHdzya9ErckczVCqVS/CXuadCHlC3hSb0LY4dc=

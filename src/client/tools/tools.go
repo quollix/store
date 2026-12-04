@@ -19,11 +19,6 @@ var (
 )
 
 const (
-	latestTagPrefix = "latest-"
-	stableTagPrefix = "stable-"
-)
-
-const (
 	AppFileExtension         = ".yml"
 	ImageField               = "image"
 	TagField                 = "tag"
@@ -56,24 +51,4 @@ func EqualYaml(t *testing.T, a, b []byte) {
 	assert.Nil(t, yaml.Unmarshal(a, &v1))
 	assert.Nil(t, yaml.Unmarshal(b, &v2))
 	assert.Equal(t, v2, v1)
-}
-
-func SplitTag(tag string) (string, string, string) {
-	prefix := ""
-	if strings.HasPrefix(tag, "v") {
-		prefix = "v"
-		tag = strings.TrimPrefix(tag, "v")
-	} else if strings.HasPrefix(tag, latestTagPrefix) {
-		prefix = latestTagPrefix
-		tag = strings.TrimPrefix(tag, prefix)
-	} else if strings.HasPrefix(tag, stableTagPrefix) {
-		prefix = stableTagPrefix
-		tag = strings.TrimPrefix(tag, prefix)
-	}
-	suffix := ""
-	if idx := strings.Index(tag, "-"); idx != -1 {
-		suffix = tag[idx:]
-		tag = tag[:idx]
-	}
-	return prefix, tag, suffix
 }

@@ -17,7 +17,7 @@ type TagSelector interface {
 type TagSelectorImpl struct{}
 
 func (t *TagSelectorImpl) SelectLatestTag(originalTag string, tagList []string) (string, bool, error) {
-	prefix, coreTagNumbers, suffix := tools.SplitTag(originalTag)
+	prefix, coreTagNumbers, suffix := u.SplitTag(originalTag)
 	originalTagNumbers, err := t.Parse(coreTagNumbers)
 	if err != nil {
 		return "", false, u.Logger.AddContext(err, tools.TagField, originalTag)
@@ -49,7 +49,7 @@ type parsedTag struct {
 func (t *TagSelectorImpl) filterCompatibleTags(tagList []string, prefix, suffix string) []parsedTag {
 	candidates := make([]parsedTag, 0, len(tagList))
 	for _, tag := range tagList {
-		candidatePrefix, coreTagNumbers, candidateSuffix := tools.SplitTag(tag)
+		candidatePrefix, coreTagNumbers, candidateSuffix := u.SplitTag(tag)
 		if candidatePrefix != prefix || !compatibleSuffix(suffix, candidateSuffix) {
 			continue
 		}

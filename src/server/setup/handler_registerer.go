@@ -142,7 +142,7 @@ const defaultFrontendContent = `
 <h1>Quollix App Store</h1>
 <p>You cannot interact with this server via a web interface.</p>
 <p>Please visit the 
-	<a href="https://quollix.org/docs/project/app-store/" target="_blank">usage tutorial on our website</a>.
+	<a href="https://quollix.org/docs/project/app-store/">usage tutorial on the official website</a>.
 </p>
 `
 

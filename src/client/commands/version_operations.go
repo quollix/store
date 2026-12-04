@@ -48,6 +48,7 @@ func uploadVersionsFromAppsDirectory(config versionUploadConfig) ([]versionUploa
 	results := make([]versionUploadResult, 0, len(appNames))
 	didUploadFail := false
 	for _, appName := range appNames {
+		fmt.Printf("Uploading %s...\n", appName)
 		request, err := prepareVersionUploadRequest(config, appName)
 		if err != nil {
 			logVersionUploadError(appName, err)
@@ -133,7 +134,7 @@ func extractMainServiceVersionName(appContent []byte, appName string) (string, e
 		if service.Name != appName {
 			continue
 		}
-		_, versionName, _ := tools.SplitTag(strings.TrimSpace(service.Tag))
+		_, versionName, _ := u.SplitTag(strings.TrimSpace(service.Tag))
 		if versionName == "" {
 			return "", u.Logger.NewError("main service image tag is empty", tools.AppField, appName)
 		}
