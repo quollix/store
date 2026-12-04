@@ -3,8 +3,8 @@ module ci-runner
 go 1.27.4
 
 require (
-	github.com/quollix/common v1.4.1
-	github.com/quollix/taskrunner v1.2.9
+	github.com/quollix/common v1.4.4
+	github.com/quollix/taskrunner v1.2.10
 	github.com/spf13/cobra v1.10.2
 )
 
@@ -20,7 +20,7 @@ require (
 	github.com/lib/pq v1.12.3 // indirect
 	github.com/mattn/go-shellwords v1.0.17 // indirect
 	github.com/opencontainers/go-digest v1.0.0 // indirect
-	github.com/quollix/deepstack v1.2.5 // indirect
+	github.com/quollix/deepstack v1.2.6 // indirect
 	github.com/rogpeppe/go-internal v1.14.1 // indirect
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3 // indirect
 	github.com/sirupsen/logrus v1.10.2 // indirect
