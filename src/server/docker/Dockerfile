@@ -1,4 +1,4 @@
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 RUN addgroup -g 10001 -S app \
  && adduser -S -D -H -h /nonexistent -s /sbin/nologin -G app -u 10001 app
